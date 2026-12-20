@@ -17,7 +17,7 @@ export default defineConfig({
       },
   },
 
-  site: 'https://yarosprojects.dev',
+  site: 'https://yarosprojects.com',
   base: '/',
 
   redirects: {
